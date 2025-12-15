@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1-2</title>
+    <!-- Vue 3 CDN -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+    <div id="app">
+        <h1 v-bind:class="titleClass">change the color to red</h1>
+    </div>
+
+    <script>
+        const {createApp, ref} = Vue 
+
+        createApp({
+            setup() {
+                const titleClass = 'title'
+                return {
+                    titleClass
+                }
+            }
+        }).mount('#app')
+    </script>
+    <style>
+        .title {
+            color: red;
+        }
+    </style>
+</body>
+</html>
